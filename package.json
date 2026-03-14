@@ -1,0 +1,26 @@
+{
+  "name": "cloudtour-be",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "@supabase/supabase-js": "^2.99.1",
+    "hono": "^4.7.10",
+    "resend": "^6.9.3",
+    "stripe": "^20.4.1",
+    "zod": "^4.3.6",
+    "@cloudtour/db": "workspace:*",
+    "@cloudtour/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.7.0"
+  }
+}
